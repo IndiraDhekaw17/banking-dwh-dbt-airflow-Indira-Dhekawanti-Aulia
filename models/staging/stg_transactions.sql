@@ -6,9 +6,17 @@ cleaned as (
     select
         transaction_id,
         account_id,
-        merchant_name,
         transaction_date,
-        transaction_time
+        transaction_time,
+        transaction_type,
+        amount,
+        balance_after,
+        merchant_name,
+        merchant_category,
+        channel,
+        location,
+        description,
+        status
     from source
 )
 
